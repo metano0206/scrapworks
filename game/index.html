@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrapworks — a junkyard physics sandbox</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="toolbar" aria-label="Build toolbar"></div>
+  <div id="actions">
+    <button id="btn-play" class="action primary">▶ Play</button>
+    <button id="btn-demo" class="action demo">🚀 DEMO: ignite!</button>
+    <button id="btn-reset" class="action">↺ Reset cart</button>
+    <button id="btn-clear" class="action">✕ Clear all</button>
+  </div>
+  <p id="help">Build with the mouse — drag wood between points, bolt on wheels, rockets, springs and propellers.
+  Hold <b>SPACE</b> to power the machine. Reach the checkered flag. Wood snaps if you push it too far: build it stronger.</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
